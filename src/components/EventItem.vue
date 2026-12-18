@@ -233,6 +233,21 @@ const copyEventLink = async () => {
   line-height: 1.6;
 }
 
+.event-description :deep(p),
+.event-description :deep(ul),
+.event-description :deep(ol) {
+  margin: 0 0 0.75rem;
+}
+
+.event-description :deep(ul),
+.event-description :deep(ol) {
+  padding-left: 1.5rem;
+}
+
+.event-description :deep(li + li) {
+  margin-top: 0.25rem;
+}
+
 .event-participants {
   margin-top: 1.5rem;
 }
